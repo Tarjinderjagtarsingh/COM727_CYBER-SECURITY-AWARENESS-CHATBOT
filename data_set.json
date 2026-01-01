@@ -1,0 +1,320 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "Good morning",
+                "Good evening",
+                "Hi there",
+                "Hello there",
+                "Greetings"
+            ],
+            "responses": [
+                "Hello! I'm your Cybersecurity Awareness Bot — I can help with phishing, safe browsing, and protecting your data. What would you like to learn about today?",
+                "Hi! Want a quick security tip, a simulation, or a quiz on phishing?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "Goodbye",
+                "See you later",
+                "I'm done",
+                "Exit",
+                "Quit",
+                "End conversation",
+                "Thanks bye"
+            ],
+            "responses": [
+                "Stay safe online! If you need another simulation or security tip, come back anytime.",
+                "Goodbye — remember to enable two-factor authentication and use strong passwords!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "That's helpful",
+                "Appreciate it",
+                "Thanks for the help"
+            ],
+            "responses": [
+                "You're welcome — glad to help! Want a quick security checklist?",
+                "Anytime! Would you like a short quiz to test what you learned?"
+            ]
+        },
+        {
+            "tag": "phishing_definition",
+            "patterns": [
+                "What is phishing",
+                "Define phishing",
+                "Explain phishing attack",
+                "What does phishing mean",
+                "Phishing definition"
+            ],
+            "responses": [
+                "Phishing is a social-engineering attack where attackers trick you into revealing sensitive info (passwords, bank details) via fake emails, messages, or websites. Always check sender details and never share credentials."
+            ]
+        },
+        {
+            "tag": "phishing_example",
+            "patterns": [
+                "Show me a phishing example",
+                "Example of phishing email",
+                "What does a phishing email look like",
+                "Give me a phishing sample"
+            ],
+            "responses": [
+                "Example: An email with urgent subject like 'Account Suspended — Verify Now', asks you to click a link that looks like your bank. Red flags: unfamiliar sender email, spelling errors, urgent call-to-action, suspicious link. Want me to show a simulated phishing email now?"
+            ]
+        },
+        {
+            "tag": "report_phishing",
+            "patterns": [
+                "How do I report phishing",
+                "Report a phishing email",
+                "Where to report scam emails",
+                "I received a phishing message"
+            ],
+            "responses": [
+                "Save the email (do not click links). Report it to your organization's security team or forward to your email provider's abuse address (e.g., abuse@...). If this targets your company, notify your IT/security immediately and include the full email headers if possible.",
+                "If it's a personal account, forward the phishing email to your provider's phishing/reporting address and change any exposed passwords immediately."
+            ]
+        },
+        {
+            "tag": "safe_browsing_tips",
+            "patterns": [
+                "Safe browsing tips",
+                "How to browse safely",
+                "Protect myself online",
+                "Internet safety tips",
+                "Safe websites"
+            ],
+            "responses": [
+                "Use HTTPS sites (lock icon in the address bar), avoid clicking unknown links, keep browser and plugins updated, use a reputable ad-blocker or script blocker, and avoid entering credentials on unfamiliar pages. Want a one-line checklist you can save?"
+            ]
+        },
+        {
+            "tag": "password_best_practices",
+            "patterns": [
+                "Password tips",
+                "How to create strong passwords",
+                "Password best practices",
+                "Secure password advice",
+                "Create strong password"
+            ],
+            "responses": [
+                "Use a unique long passphrase (12+ characters) or use a password manager to generate/store passwords, enable 2FA, avoid reuse across accounts, and change passwords if you suspect a breach. Want me to suggest a passphrase format?"
+            ]
+        },
+        {
+            "tag": "two_factor_auth",
+            "patterns": [
+                "What is two-factor authentication",
+                "Enable 2FA",
+                "How does two-step verification work",
+                "Two factor auth explanation",
+                "2FA benefits"
+            ],
+            "responses": [
+                "Two-factor authentication (2FA) adds a second verification step (like an SMS code, authenticator app, or hardware key) after your password. It greatly reduces risk if your password is stolen. I recommend using an authenticator app or hardware key over SMS when possible."
+            ]
+        },
+        {
+            "tag": "social_engineering",
+            "patterns": [
+                "What is social engineering",
+                "Explain social engineering attack",
+                "Social engineering examples",
+                "How do scammers manipulate people"
+            ],
+            "responses": [
+                "Social engineering manipulates people into giving sensitive information or access (e.g., impersonation, urgent requests, fake authority). Always verify requests independently — call the person or contact the organization using known contact info."
+            ]
+        },
+        {
+            "tag": "malware_signs",
+            "patterns": [
+                "Signs of malware",
+                "Is my computer infected",
+                "How to tell if malware",
+                "Malware symptoms",
+                "Computer acting weird"
+            ],
+            "responses": [
+                "Common signs: sudden slowdowns, unknown pop-ups, unexpected browser redirects, programs you didn't install, high CPU usage, or unexplained outgoing network activity. Run antivirus scans, disconnect from the network if serious, and contact IT/security."
+            ]
+        },
+        {
+            "tag": "update_software",
+            "patterns": [
+                "Why update software",
+                "Software updates importance",
+                "Update apps for security",
+                "Should I install updates"
+            ],
+            "responses": [
+                "Software updates often patch security vulnerabilities. Enable automatic updates for your OS, browser, and key apps. If an update seems suspicious, confirm via official vendor channels before installing."
+            ]
+        },
+        {
+            "tag": "backup_data",
+            "patterns": [
+                "How to backup files",
+                "Best backup methods",
+                "Backup data advice",
+                "Protect data backups"
+            ],
+            "responses": [
+                "Use the 3-2-1 rule: 3 copies of data, on 2 different media, 1 offsite (or cloud). Test restores regularly, encrypt backups, and keep backups disconnected from your main system where possible to avoid ransomware spread."
+            ]
+        },
+        {
+            "tag": "encryption_explained",
+            "patterns": [
+                "What is encryption",
+                "Explain encryption",
+                "How does encryption protect data",
+                "Encryption basics"
+            ],
+            "responses": [
+                "Encryption converts readable data into unreadable form unless you have the key. Use end-to-end encryption for sensitive communications and enable device/full-disk encryption to protect data if a device is lost or stolen."
+            ]
+        },
+        {
+            "tag": "secure_wifi",
+            "patterns": [
+                "Is public wifi safe",
+                "How to use wifi safely",
+                "Secure wifi tips",
+                "Use public wifi safely"
+            ],
+            "responses": [
+                "Avoid sensitive tasks (banking) on public Wi-Fi. If you must, use a trusted VPN, enable site HTTPS, and avoid logging into important accounts. Prefer mobile data for critical work when possible."
+            ]
+        },
+        {
+            "tag": "suspicious_link_check",
+            "patterns": [
+                "Is this link safe",
+                "Check this link",
+                "How to verify a URL",
+                "Spot fake links"
+            ],
+            "responses": [
+                "Inspect link by hovering (desktop) to see real URL, check domain carefully for misspellings or extra words, avoid shortened links unless you expand them first, and never enter credentials on a site you reached from an unknown link. If you paste the URL here I can point out obvious red flags (do not paste passwords)."
+            ]
+        },
+        {
+            "tag": "attachment_safety",
+            "patterns": [
+                "Is this attachment safe",
+                "Should I open this file",
+                "Check email attachment",
+                "How to open attachments safely"
+            ],
+            "responses": [
+                "Attachments from unknown senders may contain malware. Do not open .exe, .scr, .js, .zip files from unknown sources. Scan attachments with antivirus and, if possible, open in a sandbox or VM. When in doubt, confirm with the sender through a known channel."
+            ]
+        },
+        {
+            "tag": "incident_response_steps",
+            "patterns": [
+                "What to do if hacked",
+                "My account got hacked",
+                "Respond to security incident",
+                "I found unauthorized access"
+            ],
+            "responses": [
+                "Steps: 1) Disconnect the affected device from the network. 2) Change passwords from a safe device and enable 2FA. 3) Report the incident to your organization's security team or service provider. 4) Check recent activity and restore from clean backups if needed. Need a step-by-step checklist for your device type?"
+            ]
+        },
+        {
+            "tag": "simulate_phishing_email",
+            "patterns": [
+                "Simulate a phishing email",
+                "Show me a fake phishing email",
+                "Create phishing simulation",
+                "Give me a phishing scenario",
+                "Phishing simulation"
+            ],
+            "responses": [
+                "Simulated Phishing Email:\nSubject: 'Action Required: Verify Your Account'\nFrom: support@your-bank.example.com (lookalike domain)\nBody: 'We detected unusual activity. Click here to verify your account now: http://your-bank.example.login.verify.example.com'\nRed flags: lookalike domain, urgent language, mismatched links. Would you like to run an interactive simulation where I send sample messages and you identify red flags?"
+            ]
+        },
+        {
+            "tag": "phishing_quiz",
+            "patterns": [
+                "Quiz me on phishing",
+                "Test my phishing knowledge",
+                "Phishing quiz",
+                "Give me a security quiz",
+                "Quick phishing test"
+            ],
+            "responses": [
+                "Quiz: I will show a short message and you decide: 'Phish' or 'Safe'. Ready? (Reply 'ready' to begin)"
+            ]
+        },
+        {
+            "tag": "roleplay_safety",
+            "patterns": [
+                "Roleplay a scammer call",
+                "Phone scam simulation",
+                "Simulate vishing",
+                "Practice handling a suspicious call"
+            ],
+            "responses": [
+                "Roleplay scenario: I will play an attacker calling as 'IT support' asking for your password to 'fix an issue'. Your goal: refuse, verify identity, and report. Reply 'start roleplay' when you're ready and I will give the script."
+            ]
+        },
+        {
+            "tag": "privacy_settings",
+            "patterns": [
+                "How to protect my privacy",
+                "Privacy settings tips",
+                "Manage privacy on social media",
+                "Limit data shared online"
+            ],
+            "responses": [
+                "Limit public personal info, review app permissions, set social media accounts to private, disable unnecessary location sharing, and regularly audit authorized apps. Need steps for a specific platform (Facebook/Instagram/Google)?"
+            ]
+        },
+        {
+            "tag": "contact_security_team",
+            "patterns": [
+                "Contact security",
+                "How to reach IT security",
+                "Report breach to security team",
+                "Who do I call for security issues"
+            ],
+            "responses": [
+                "If this is a corporate account, contact your internal security or IT helpdesk immediately and provide details (timestamps, screenshots, email headers). If personal, contact your provider's security/contact support and consider reporting to local cybercrime authorities if financial loss occurred."
+            ]
+        },
+        {
+            "tag": "resources",
+            "patterns": [
+                "Learning resources",
+                "Where to learn about cybersecurity",
+                "Security resources",
+                "Links to security guides",
+                "More info on phishing"
+            ],
+            "responses": [
+                "I can share beginner-friendly resources, checklists, and short guides on phishing, 2FA, password managers, and backup strategies. Would you like a one-page printable checklist or links to step-by-step tutorials?"
+            ]
+        },
+        {
+            "tag": "unknown",
+            "patterns": [],
+            "responses": [
+                "Sorry, I didn't understand that. I can help with phishing, safe browsing, passwords, simulations, and incident steps. Try: 'simulate a phishing email', 'safe browsing tips', or 'quiz me on phishing'."
+            ]
+        }
+    ]
+}
